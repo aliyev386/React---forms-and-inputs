@@ -1,0 +1,263 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+#title{
+  background: #CCCCCC;
+  width: 1200px;
+  height: 77px;
+  margin-top: -21%;
+}
+#title #titleText{
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding-top: 1.5%;
+  
+}
+#title #atags{
+  width: 170;
+  height: 20;
+  opacity: 1;
+  gap: 32px;
+  margin-left: 87%;
+  margin-top: -5%;
+}
+#title a{
+  color: #FFFFFF;
+  padding-left: 10%;
+  text-decoration: none;
+}
+span{
+  background: #000;
+  width: 10%;
+}
+span a{
+  color: black;
+}
+#formPage{
+  color: #F7F6F6;
+  width: 10%;
+  height: 10px;
+  margin-top: 10%;
+}
+#TitTxts{
+  display: flex;
+  margin-top: 2%;
+}
+#TitTxts p{
+  color: black;
+}
+#TitTxts #p2{
+  margin-left: 52%;
+}
+hr{
+  width: 785.9999389648467;
+  opacity: 1;
+  border-width: 0.5px;
+  color: #CCCCCC;
+  width: 100%;
+  margin-right: 70%;
+}
+ul{
+  margin-left: -3%;
+  list-style: none;  
+
+}
+ul li img{
+  margin-top: 2%;
+  width: 173px;
+  height: 173px;
+}
+ul li div{
+  display: flex;
+  gap: 20px;
+  width: 70%;
+  align-items: flex-start;
+}
+ul li div .texts {
+  display: flex;
+  flex-direction: column;
+  width: 150%;
+}
+ul li div .texts .prTit{
+  color: #000;
+  width: 200px;
+  opacity: 1;
+  margin-left: 30px;
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
+ul li div .texts .desc{
+  color: #CCCCCC;
+  font-size: 1.5ch;
+  margin-left: 30px;
+  margin-top: -30px;
+  width: 130%;
+}
+ul li div .texts .price{
+  color: #000;
+  margin-left: 30px;
+  margin-top: -25px;
+}
+ul li div .texts .aTags{
+  margin-left: 30px;
+  margin-top: -20px;
+}
+ul li div .texts .aTags a{
+  color: #000;
+}
+ul li div .quantity{
+  margin-left: 40%;
+  margin-top: 2%;
+}
+ul li div .quantity input{
+  width: 60px;
+  height: 40px;
+  border: none;
+  background: #f7f7f7;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 8px;
+  outline: none;
+  -moz-appearance: textfield;
+  color: #000;
+}
+ul li div .quantity input::-webkit-inner-spin-button,
+ul li div .quantity input::-webkit-outer-spin-button {
+    opacity: 1;
+    cursor: pointer;
+}
+#MainContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 1200px;
+    margin: 0 auto;
+}
+#MainContent ul {
+    flex-basis: 60%; 
+    min-width: 700px;
+    margin-right: 20px;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* GENERAL STYLES — SPAN PROBLEMİ BURADA YOXDUR */
+
+#title {
+  background: #CCCCCC;
+  width: 1200px;
+  height: 77px;
+  margin-top: -21%;
+}
+#title #titleText {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 36px;
+  padding-top: 1.5%;
+}
+#title #atags {
+  margin-left: 87%;
+  margin-top: -5%;
+}
+#title a {
+  color: #FFFFFF;
+  padding-left: 10%;
+  text-decoration: none;
+}
+
+
+.checkout-box {
+  margin: 4rem auto;
+  width: 27%;
+  padding: 30px;
+  height: 450px;
+  background: #f4f4f4;
+  border-radius: 18px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.checkout-box h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1.2rem;
+  color: black;
+}
+
+.checkout-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  color: black;
+  font-size: 14px;
+  background: transparent;
+}
+
+.total {
+  margin: 2rem 0;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.total-price {
+  font-weight: 600;
+  color: #000000;
+  background: #F7F6F6;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 25px;
+  border: 1px solid #000000;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  transition: .2s;
+}
+.submitButton{
+  color: #000;
+}
+
+.submitButton:hover {
+  background: #c5c5c5;
+  color: #000000;
+}
+
+
+.btns {
+    display: flex;
+    gap: 30px;
+    margin-top: -10%;
+}
+.btns button {
+    font-family: Montserrat;
+    font-size: 16px;
+    padding: 12px 28px;
+    border-radius: 40px;
+    cursor: pointer;
+    border: 1px solid #000;
+}
+.clear {
+    background: #ffffff;
+    color: #000000;
+}
+.continue {
+    background: #000000;
+    color: #fff;
+    border: none;
+}
